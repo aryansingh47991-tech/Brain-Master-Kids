@@ -1,0 +1,6 @@
+{
+  "name": "Brain Master Kids",
+  "description": "Colorful kids puzzle and brain game with 6 playful puzzle modes, 50 unique levels, daily challenges, star and coin rewards, and child-friendly sound effects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
